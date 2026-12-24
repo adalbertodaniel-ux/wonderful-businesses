@@ -148,29 +148,6 @@
       "epsDeclines": 0,
       "negativeEquity": false,
       "liq2m": 20363800
-    },
-    {
-      "ticker": "TFCO4",
-      "name": "TRACK FIELD PN",
-      "sector": "Tecidos, Vestuário e Calçados",
-      "subIndustry": "Vestuário",
-      "index": "B3",
-      "founded": null,
-      "ipoYear": null,
-      "price": 9.89,
-      "pe": 9.96,
-      "peHist": null,
-      "eps": 0.9929718875502008,
-      "epsNorm": null,
-      "roe5": 23.96,
-      "roic5": 25.94,
-      "netMargin5": 13.31,
-      "de": 0.21,
-      "divYield": 3.39,
-      "epsGrowth5": 21.28,
-      "epsDeclines": 0,
-      "negativeEquity": false,
-      "liq2m": 20767300
     }
   ]
 }

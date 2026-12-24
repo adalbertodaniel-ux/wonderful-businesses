@@ -259,6 +259,27 @@
       "staticEps": false,
       "moat": "Líder em pistões e componentes de motor, com forte mercado de reposição, que é menos cíclico que a venda para montadoras.",
       "note": "Risco de longo prazo: dependência de motores a combustão."
+    },
+    {
+      "ticker": "TFCO4",
+      "name": "TRACK FIELD PN",
+      "sector": "Vestuário",
+      "founded": 1988,
+      "berkshire": false,
+      "bank": false,
+      "price": 9.89,
+      "pe": 9.96,
+      "peHist": null,
+      "roe": 23.96,
+      "roic": 25.94,
+      "netMargin": 13.31,
+      "de": 0.21,
+      "divYield": 3.39,
+      "g": 0.12,
+      "epsBase": 0.99,
+      "staticEps": false,
+      "moat": "Marca de roupas esportivas com modelo de franquias e comunidade de corridas (TF Sports), alto retorno sobre capital e quase sem dívida.",
+      "note": "Marca de moda/estilo de vida: avalie se a força da marca é durável. Entrou pelo screener em 2026-12-24."
     }
   ]
 }
