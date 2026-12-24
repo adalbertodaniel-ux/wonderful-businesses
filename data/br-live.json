@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:41:16.497Z",
+  "updatedAt": "2026-12-24T16:46:27.824Z",
   "source": "Fundamentus",
   "quotes": {
     "WEGE3": {
@@ -145,6 +145,18 @@
       "divYield": 9.5,
       "de": 0.79,
       "revGrowth5": 7.72
+    },
+    "TFCO4": {
+      "price": 8.79,
+      "changePct": null,
+      "pe": 8.85,
+      "eps": 0.9932203389830508,
+      "roe": 23.96,
+      "roic": 25.94,
+      "netMargin": 13.31,
+      "divYield": 3.03,
+      "de": 0.21,
+      "revGrowth5": 21.28
     }
   }
 }
