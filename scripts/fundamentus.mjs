@@ -3,10 +3,22 @@
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 
-async function get(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pt-BR' } });
-  if (!r.ok) throw new Error(`${r.status} em ${url}`);
-  return Buffer.from(await r.arrayBuffer()).toString('latin1');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// O Fundamentus às vezes fica fora do ar ou demora a responder: tenta até 5 vezes, esperando 1, 2, 4 e 8 minutos
+async function get(url, tries = 5) {
+  for (let t = 1; ; t++) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pt-BR' }, signal: AbortSignal.timeout(60_000) });
+      if (!r.ok) throw new Error(`${r.status} em ${url}`);
+      return Buffer.from(await r.arrayBuffer()).toString('latin1');
+    } catch (e) {
+      if (t >= tries) throw e;
+      const wait = 60_000 * 2 ** (t - 1);
+      console.warn(`Tentativa ${t} falhou (${e.cause?.code || e.message}); nova tentativa em ${wait / 60000} min…`);
+      await sleep(wait);
+    }
+  }
 }
 
 // O Fundamentus escreve acentos como entidades HTML (&iacute;, &ccedil;...): decodifica antes de comparar textos
